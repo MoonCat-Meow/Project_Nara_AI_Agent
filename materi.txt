@@ -1,0 +1,10 @@
+Python adalah bahasa pemrograman yang bersifat interpretatif dan high-level.
+Python dibuat oleh Guido van Rossum dan pertama kali dirilis pada tahun 1991.
+Bahasa ini mudah dipelajari karena sintaksnya sederhana dan jelas.
+Python mendukung berbagai paradigma pemrograman, termasuk procedural, object-oriented, dan functional.
+Python memiliki banyak library dan framework yang memudahkan pengembangan aplikasi.
+Python sering digunakan untuk web development, data science, machine learning, dan automasi.
+Python memiliki komunitas besar yang aktif dan banyak sumber belajar gratis.
+Fitur utama Python termasuk dynamic typing, memory management otomatis, dan portabilitas.
+Python dapat dijalankan di berbagai sistem operasi seperti Windows, Linux, dan macOS.
+Kelebihan Python adalah mudah dibaca, fleksibel, dan memiliki ekosistem yang luas.

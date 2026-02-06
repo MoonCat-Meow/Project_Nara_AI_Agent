@@ -1,0 +1,20 @@
+Soal 1: Apa bahasa pemrograman yang mudah dipelajari dan populer untuk AI?
+Soal 2: Apa fungsi dari variabel dalam Python?
+Soal 3: Sebutkan library populer Python untuk data science!
+Soal 4: Apa itu loop dalam pemrograman?
+Soal 5: Apa yang dilakukan fungsi print()?
+Soal 6: Apa itu list dalam Python?
+Soal 7: Apa itu dictionary dalam Python?
+Soal 8: Sebutkan tipe data numerik di Python!
+Soal 9: Apa itu string dalam Python?
+Soal 10: Bagaimana cara membuat komentar di Python?
+Soal 11: Apa itu if statement?
+Soal 12: Apa itu for loop?
+Soal 13: Apa itu while loop?
+Soal 14: Apa itu function/fungsi?
+Soal 15: Bagaimana cara import library di Python?
+Soal 16: Apa itu module di Python?
+Soal 17: Apa itu class dalam Python?
+Soal 18: Apa itu object dalam Python?
+Soal 19: Apa itu exception dalam Python?
+Soal 20: Apa perbedaan list dan tuple?

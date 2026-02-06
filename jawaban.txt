@@ -1,0 +1,20 @@
+Python
+Tempat menyimpan data
+NumPy, Pandas, Matplotlib
+Mengulang perintah beberapa kali
+Menampilkan output ke layar
+Kumpulan data yang terurut
+Kumpulan pasangan key-value
+int, float
+Teks/karakter
+Menggunakan tanda #
+Percabangan/logika
+Loop dengan range tertentu
+Loop selama kondisi benar
+Blok kode yang bisa dipanggil
+Dengan import library_name
+File Python yang berisi kode
+Blueprint untuk membuat object
+Instance dari class
+Kesalahan yang terjadi saat program berjalan
+List bisa diubah, tuple tidak bisa diubah
